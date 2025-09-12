@@ -1,0 +1,19 @@
+<div class="mb-4">
+  <h2 class="display-4 fw-semibold mb-3">ваш основной офер/предложение</h2>
+  <p class="text-muted fs-5 mb-4">укажите одно специальное предложение или<br>акцию, которое будет звучать в диалоге</p>
+</div>
+
+<div class="mb-4">
+  <label for="main_offer" class="visually-hidden">Офер / предложение</label>
+  <textarea id="main_offer" data-restore="mainOffer" class="form-control form-control-lg textarea-large" rows="6" placeholder="участникам вебинара скидка 20% на первый курс"></textarea>
+</div>
+
+<div class="mt-3">
+  <button type="button"
+     class="btn btn-dark rounded-pill px-4 py-2 step-next"
+     data-question="mainOffer"
+     data-source="#main_offer"
+     data-next-url="<%= survey_step_path(step: @step + 1) %>" disabled>далее</button>
+</div>
+
+

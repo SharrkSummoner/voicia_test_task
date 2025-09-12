@@ -1,0 +1,21 @@
+<div class="mb-4">
+  <h2 class="display-4 fw-semibold mb-3">умный робот уже готов<br>давайте сделаем тестовый звонок</h2>
+</div>
+
+<div class="mb-3 step-field-narrow">
+  <input id="contact_name" data-restore="contactName" type="text" class="form-control form-control-lg" placeholder="как к вам обращаться">
+  </div>
+
+<div class="mb-4 step-field-narrow">
+  <input id="test_phone" data-restore="phone" type="tel" class="form-control form-control-lg" placeholder="номер телефона для тестового звонка" data-mask="ru-phone" inputmode="tel" autocomplete="tel">
+</div>
+
+<div class="mt-3">
+  <button type="button"
+     class="btn btn-dark rounded-pill px-4 py-2 step-next"
+     data-questions="contactName,phone"
+     data-sources="#contact_name,#test_phone"
+     data-next-url="<%= survey_final_path %>" disabled>сделать тестовый звонок</button>
+</div>
+
+

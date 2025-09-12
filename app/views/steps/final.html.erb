@@ -1,0 +1,20 @@
+<% content_for :title, "Завершение" %>
+
+<div class="container py-5 final-center">
+  <div class="mx-auto text-center" style="max-width: 720px;">
+    <h1 class="display-5 fw-bold mb-3">робот сейчас вам позвонит!</h1>
+    <p class="text-muted fs-5 mb-4">мы собрали все ответы и запустили подготовку тестового звонка.</p>
+    <%= link_to 'Продолжить', 'https://voicia.ru/end_new2_quiz', class: 'btn btn-dark rounded-pill btn-continue-lg' %>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function(){
+    try {
+      var raw = sessionStorage.getItem('surveyAnswers');
+      var answers = raw ? JSON.parse(raw) : {};
+      // eslint-disable-next-line no-console
+      console.log('Survey answers:', answers);
+    } catch (e) {}
+  });
+</script>

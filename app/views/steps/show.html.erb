@@ -1,0 +1,48 @@
+<% content_for :title, "Анкета — Шаг #{@step} из #{@total_steps}" %>
+
+<div class="container py-4">
+  <div class="stepper-container">
+  <div class="d-flex align-items-center justify-content-between mb-3">
+    <div class="d-flex align-items-center gap-3">
+      <% if @step > 1 %>
+        <%= link_to survey_step_path(step: @step - 1), class: 'text-dark text-decoration-none' do %>
+          <i class="bi bi-arrow-left fs-4"></i>
+        <% end %>
+      <% else %>
+        <span class="fs-4" style="visibility:hidden"><i class="bi bi-arrow-left"></i></span>
+      <% end %>
+      <div class="fs-4"><%= @step %> / <%= @total_steps %></div>
+    </div>
+  </div>
+
+  <!-- Визуальный степпер -->
+  <div class="stepper mb-4" role="progressbar" aria-valuemin="1" aria-valuemax="<%= @total_steps %>" aria-valuenow="<%= @step %>">
+    <ol class="stepper-list">
+      <% (1..@total_steps).each do |i| %>
+        <% classes = [] %>
+        <% classes << 'completed' if i < @step %>
+        <% classes << 'is-active' if i == @step %>
+        <li class="stepper-item <%= classes.join(' ') %>">
+          <span class="stepper-dot"></span>
+        </li>
+      <% end %>
+    </ol>
+  </div>
+
+  <!-- Контент шага -->
+  <div class="stepper-content">
+    <div>
+      <% partial_path = "steps/step#{@step}" %>
+      <% if lookup_context.exists?(partial_path, [], true) %>
+        <%= render partial_path %>
+      <% else %>
+        <div class="card">
+          <div class="card-body">
+            <p class="mb-0 text-muted">Контент для шага <%= @step %> пока не добавлен.</p>
+          </div>
+        </div>
+      <% end %>
+    </div>
+  </div>
+  </div>
+</div>

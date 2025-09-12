@@ -1,0 +1,143 @@
+<% content_for :title, 'Voicia' %>
+
+<!-- Герой-секция: основной оффер и быстрые шаги -->
+<div class="py-5 py-lg-5">
+  <div class="container">
+    <div class="rounded-5 p-4 p-lg-5 bg-white">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-12 col-lg-8">
+          <h1 class="fw-semibold display-5 mb-3">
+            Запусти новый инструмент лидогенерации всего за 10 минут<br>
+            и получи бонус от Elama
+          </h1>
+          <!-- Бейдж с бонусом -->
+          <div class="hero-bonus mt-2 mb-4">94 500 руб</div>
+        </div>
+        <div class="col-12 col-lg-4"><!-- Место под иллюстрацию --></div>
+      </div>
+
+      <!-- Быстрые шаги -->
+      <div class="row mt-3">
+        <div class="col-12">
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 gy-4 gx-lg-0 text-center">
+            <div class="col">
+              <div class="d-flex flex-column align-items-center w-100">
+                <div class="step-number mb-3">01</div>
+                <div class="step-text">запусти умного голосового робота за 3 минуты с помощью автосборки</div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="d-flex flex-column align-items-center w-100">
+                <div class="step-number mb-3">02</div>
+                <div class="step-text">размести строчку кода в хэдер своего сайта для старта сбора данных</div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="d-flex flex-column align-items-center w-100">
+                <div class="step-number mb-3">03</div>
+                <div class="step-text">получи на баланс подарок от Elama и запусти рекламную кампанию</div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="d-flex flex-column align-items-center w-100">
+                <div class="step-number mb-3">04</div>
+                <div class="step-text">получи первых лидов и аналитику по источникам уже завтра</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Кнопки CTA -->
+      <div class="d-flex flex-column flex-sm-row flex-wrap align-items-center justify-content-start gap-3 mt-5">
+        <%= link_to survey_step_path(step: 1), class: 'phone-pill text-decoration-none' do %>+7 911 999 99 99
+        <% end %>
+        <%= link_to survey_step_path(step: 1), class: 'btn btn-dark btn-lg rounded-pill px-4 d-inline-flex align-items-center' do %>
+          использовать <span class="text-accent fw-bold ms-1">бесплатно</span>
+          <span class="time-badge ms-3 me-2">10 мин</span>
+          <i class="bi bi-arrow-right"></i>
+        <% end %>
+        <%= link_to 'как это работает?', survey_step_path(step: 1), class: 'text-dark fw-semibold text-decoration-none fs-5' %>
+      </div>
+    </div>
+
+    <!-- Информационный блок: слева статистика, справа описание -->
+    <div class="row mt-5 g-4 align-items-stretch">
+      <!-- Левая колонка: карточки со статистикой -->
+      <div class="col-12 col-lg-6 d-flex">
+        <div class="p-4 p-lg-5 w-100 d-flex flex-column justify-content-end align-items-end content-narrow ms-lg-auto">
+          <h2 class="h2 fw-semibold mb-3 text-end">прозваниваем собранную базу умным роботом</h2>
+          <p class="text-muted mb-4 text-end">звоним им и уточняем, интересен ли продукт/услуга. Если да, проговариваем УТП.</p>
+
+          <!-- Стек карточек статистики -->
+          <div class="stats-stack d-flex flex-column gap-3">
+            <div class="stat-card">
+              <div class="stat-left">
+                <div class="stat-circle stat-circle--gray"></div>
+                <div class="stat-number">90–97%</div>
+              </div>
+              <div class="stat-text text-end">уходят с сайта<br>ничего не купив</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-left">
+                <div class="stat-circle stat-circle--lime"></div>
+                <div class="stat-number">20–48%</div>
+              </div>
+              <div class="stat-text text-end">из них<br>идентифицируем<br>контакты</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-left">
+                <div class="stat-circle stat-circle--orange"></div>
+                <div class="stat-number">4–12%</div>
+              </div>
+              <div class="stat-text text-end">конвертируем в<br>тёплого лида<br>голосовым<br>роботом</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Правая колонка: два блок-карточки -->
+      <div class="col-12 col-lg-6 d-flex">
+        <div class="w-80 d-flex flex-column justify-content-between">
+          <div class="p-4 p-lg-5 mb-4 content-narrow">
+            <h3 class="h2 fw-semibold mb-3">идентифицируем<br>контакты</h3>
+            <p class="text-muted mb-3">распознаем контакты тех, кто пришёл на ваш сайт с рекламы, но пока не стал лидом</p>
+            <div class="d-flex flex-wrap gap-3">
+              <span class="tag-chip">ретаргетинг</span>
+              <span class="tag-chip">контекстная</span>
+              <span class="tag-chip">медийная</span>
+              <span class="tag-chip">SEO</span>
+              <span class="tag-chip">соцсети</span>
+            </div>
+          </div>
+          <div class="p-4 p-lg-5 content-narrow">
+            <h3 class="h2 fw-semibold mb-3">превращаем в тёплые лиды</h3>
+            <p class="text-muted mb-3">все заинтересованные контакты сразу попадают в вашу CRM, где в игру вступают менеджеры компании</p>
+            <span class="time-badge"><span class="me-2">🔥</span>от 450 ₽ за лида</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Нижний CTA-блок: повтор оффера и кнопок -->
+<div class="py-5 py-lg-5">
+  <div class="container">
+    <h2 class="cta-bottom-title fw-semibold mb-4 text-start">
+      Заверши регистрацию<br>
+      и получи 94 500 руб на баланс
+    </h2>
+    <div class="d-flex flex-column flex-sm-row align-items-center justify-content-start gap-3 mt-3">
+      <%= link_to survey_step_path(step: 1), class: 'phone-pill text-decoration-none' do %>+7 911 999 99 99
+      <% end %>
+      <%= link_to survey_step_path(step: 1), class: 'btn btn-dark btn-lg rounded-pill px-4 d-inline-flex align-items-center' do %>
+        использовать <span class="text-accent fw-bold ms-1">бесплатно</span>
+        <span class="time-badge ms-3 me-2">10 мин</span>
+        <i class="bi bi-arrow-right"></i>
+      <% end %>
+    </div>
+  </div>
+  
+</div>

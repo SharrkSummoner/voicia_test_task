@@ -1,0 +1,75 @@
+/* Глобальные переменные и базовые стили */
+
+:root {
+  /* Fonts */
+  --font-family-sans: 'Manrope', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+
+  /* Core colors */
+  --color-white: #ffffff;
+  --color-black: #0b0b0b;
+  --color-black-2: #1d1d1f;
+  --color-gray-1: #6e6e6e;
+  --color-gray-2: #efeff1;
+  --color-gray-3: #d6d6da;
+  --color-gray-4: #cfcfd3;
+  --color-muted: #5b6470;
+
+  /* Brand */
+  --brand-primary: #1f6bff;
+  --brand-primary-hover: #1557d9;
+
+  /* Accents */
+  --accent-lime: #ecfb98;
+  --accent-orange: #ffb27a;
+
+  /* Backgrounds */
+  --bg-page: #f3f4f7;
+  --bg-card: #ffffff;
+
+  /* Borders */
+  --border-1: #e6e8ed;
+  --border-2: #e8ecf2;
+
+  /* Badges */
+  --badge-soft-bg: #f2f5f9;
+  --badge-soft-text: #596273;
+
+  /* Text */
+  --text-strong: #0f1a2a;
+  --text-muted-1: #6e6e6e;
+  --text-muted-2: #6c7786;
+
+  /* CTA */
+  --cta-accent: #f2ff8c;
+
+  /* Buttons (outline) */
+  --btn-outline-text: #344054;
+  --btn-outline-hover-text: #0f1a2a;
+  --btn-outline-border: #d5dbe5;
+  --btn-outline-hover-bg: #f6f8fb;
+  --btn-outline-hover-border: #c6cfdb;
+
+  /* Gradients */
+  --gradient-start: #ecf2ff;
+  --gradient-end: #ffffff;
+
+  /* Shadows */
+  --shadow-hero: rgba(0,0,0,.16);
+  --shadow-navbar: rgba(0,0,0,.04);
+  --shadow-card: rgba(23,38,79,.06);
+}
+
+html, body {
+  font-family: var(--font-family-sans);
+  color: var(--color-black-2);
+  line-height: 1.4;
+  background-color: var(--bg-page);
+}
+
+/* Утилиты шрифтов и цветов по умолчанию */
+.text-muted-1 { color: var(--text-muted-1) !important; }
+.text-muted-2 { color: var(--text-muted-2) !important; }
+.text-strong { color: var(--text-strong) !important; }
+.text-accent { color: var(--accent-lime) !important; }
+
+

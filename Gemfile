@@ -41,3 +41,8 @@ group :development do
   gem "web-console"
 end
 
+# Use PostgreSQL in production (Vercel/managed DB)
+group :production do
+  gem "pg"
+end
+
